@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STOKY Pro — Gestion de stock et facturation pour Windows</title>
+<meta name="description" content="STOKY Pro : logiciel Windows de gestion de stock, facturation, caisse, chèques et livraisons. Multi-dépôts, réseau local, travail hors connexion, français et arabe.">
+<link rel="canonical" href="https://stockypro.store/">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="brand/stoky-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/stoky-mark-1024.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STOKY Pro">
+<meta property="og:title" content="STOKY Pro — Gestion de stock et facturation pour Windows">
+<meta property="og:description" content="Factures, stock multi-dépôts, caisse, chèques, livraisons et travail en réseau, même sans Internet.">
+<meta property="og:url" content="https://stockypro.store/">
+<meta property="og:image" content="https://stockypro.store/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"STOKY Pro","operatingSystem":"Windows 10, Windows 11","applicationCategory":"BusinessApplication","url":"https://stockypro.store/","image":"https://stockypro.store/brand/stoky-mark-1024.png","inLanguage":["fr","ar"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="STOKY Pro">
+      <img src="brand/stoky-mark.svg" width="36" height="36" alt="">
+      <span>STOKY <b>Pro</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#apercu" data-i18n="nav.preview">Aperçu</a>
+      <a href="#fonctions" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="#installation" data-i18n="nav.install">Installation</a>
+      <a href="#nouveautes" data-i18n="nav.news">Nouveautés</a>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="lang-toggle" id="langToggle" lang="ar" aria-label="العربية">ع</button>
+      <a class="btn btn-primary btn-sm js-download" href="https://github.com/zwalid2-ux/gestion-stock-releases/releases/latest" data-i18n="nav.download">Télécharger</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Stock · Facturation · Caisse · Livraisons</p>
+      <h1 data-i18n="hero.title">Votre commerce, <span class="accent">bien géré</span>, du magasin au dépôt.</h1>
+      <p class="lead" data-i18n="hero.lead">STOKY Pro est un logiciel Windows complet pour commerces, grossistes et distributeurs : factures, stock multi-dépôts, caisse, chèques, livraisons et travail en réseau local — même sans Internet.</p>
+      <div class="cta">
+        <a class="btn btn-primary btn-lg js-download" href="https://github.com/zwalid2-ux/gestion-stock-releases/releases/latest">
+          <svg class="win" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+          <span data-i18n="hero.download">Télécharger pour Windows</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="#apercu" data-i18n="hero.preview">Voir l'aperçu</a>
+      </div>
+      <p class="release-meta" aria-live="polite">
+        <span data-i18n="meta.os">Windows 10 / 11 · 64 bits</span>
+        <span id="metaVersion" hidden></span>
+        <span id="metaSize" hidden></span>
+        <span id="metaDate" hidden></span>
+      </p>
+    </div>
+  </section>
+
+  <section class="section preview" id="apercu" aria-labelledby="previewTitle">
+    <div class="wrap">
+      <h2 id="previewTitle" class="section-title" data-i18n="preview.title">Un aperçu de STOKY Pro</h2>
+      <p class="section-lead" data-i18n="preview.lead">Illustrations de l'interface : tableau de bord, factures, stock et caisse.</p>
+
+      <div class="tabs" role="tablist" aria-label="Écrans">
+        <button role="tab" id="tab-dash" aria-controls="panel-dash" aria-selected="true" data-i18n="tab.dash">Tableau de bord</button>
+        <button role="tab" id="tab-inv" aria-controls="panel-inv" aria-selected="false" tabindex="-1" data-i18n="tab.inv">Facture de vente</button>
+        <button role="tab" id="tab-stock" aria-controls="panel-stock" aria-selected="false" tabindex="-1" data-i18n="tab.stock">Stock &amp; dépôts</button>
+        <button role="tab" id="tab-cash" aria-controls="panel-cash" aria-selected="false" tabindex="-1" data-i18n="tab.cash">Caisse &amp; chèques</button>
+      </div>
+
+      <div class="window" dir="ltr" lang="fr">
+        <div class="titlebar">
+          <img src="brand/stoky-mark.svg" width="16" height="16" alt="">
+          <span>STOKY Pro — Magasin principal</span>
+          <i class="ctl" aria-hidden="true"><b>─</b><b>☐</b><b>✕</b></i>
+        </div>
+        <div class="app">
+          <aside class="side" aria-hidden="true">
+            <span class="on" data-for="dash">Accueil</span>
+            <span data-for="inv">Ventes</span>
+            <span>Achats</span>
+            <span data-for="stock">Stock</span>
+            <span>Contacts</span>
+            <span data-for="cash">Caisse</span>
+            <span>Rapports</span>
+            <span>Livraisons</span>
+          </aside>
+
+          <!-- Tableau de bord -->
+          <div class="panel" role="tabpanel" id="panel-dash" aria-labelledby="tab-dash">
+            <div class="kpis">
+              <div class="kpi"><small>Ventes du jour</small><strong>184 350 DA</strong><em class="up">+12 %</em></div>
+              <div class="kpi"><small>Factures</small><strong>37</strong><em>aujourd'hui</em></div>
+              <div class="kpi"><small>Encaissé</small><strong>152 900 DA</strong><em>espèces + chèques</em></div>
+              <div class="kpi warn"><small>Stock en alerte</small><strong>12</strong><em>articles</em></div>
+            </div>
+            <div class="row2">
+              <div class="card">
+                <h4>Ventes des 7 derniers jours</h4>
+                <div class="bars">
+                  <span style="--h:46%"><i>Sam</i></span><span style="--h:62%"><i>Dim</i></span><span style="--h:55%"><i>Lun</i></span>
+                  <span style="--h:78%"><i>Mar</i></span><span style="--h:64%"><i>Mer</i></span><span style="--h:88%"><i>Jeu</i></span>
+                  <span class="today" style="--h:72%"><i>Ven</i></span>
+                </div>
+              </div>
+              <div class="card">
+                <h4>Dernières factures</h4>
+                <ul class="list">
+                  <li><span>FV-0418 · Sarl El Baraka</span><b>49 794 DA</b></li>
+                  <li><span>FV-0417 · Alimentation Nour</span><b>12 350 DA</b></li>
+                  <li><span>FV-0416 · Client comptoir</span><b>3 200 DA</b></li>
+                  <li><span>FV-0415 · Superette Amine</span><b>27 900 DA</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Facture -->
+          <div class="panel" role="tabpanel" id="panel-inv" aria-labelledby="tab-inv" hidden>
+            <div class="form">
+              <label>Client<span>Sarl El Baraka</span></label>
+              <label>N°<span>FV-2026-0418</span></label>
+              <label>Date<span>04/12/2026</span></label>
+              <label>Destination<span>Magasin</span></label>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Désignation</th><th>Qté</th><th>P.U.</th><th>Total</th></tr></thead>
+                <tbody>
+                  <tr><td>Huile de table 5 L</td><td>12</td><td>1 150</td><td>13 800</td></tr>
+                  <tr><td>Sucre blanc 1 kg</td><td>40</td><td>110</td><td>4 400</td></tr>
+                  <tr><td>Café moulu 250 g</td><td>24</td><td>420</td><td>10 080</td></tr>
+                  <tr><td>Lait en poudre 500 g</td><td>30</td><td>565</td><td>16 950</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="inv-foot">
+              <div class="btns"><span class="b">Imprimer A4</span><span class="b">Ticket</span><span class="b">PDF</span><span class="b">Bon de livraison</span></div>
+              <dl class="totals">
+                <dt>Total HT</dt><dd>45 230 DA</dd>
+                <dt>TVA 9 %</dt><dd>4 071 DA</dd>
+                <dt>Timbre</dt><dd>493 DA</dd>
+                <dt class="g">Total TTC</dt><dd class="g">49 794 DA</dd>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Stock -->
+          <div class="panel" role="tabpanel" id="panel-stock" aria-labelledby="tab-stock" hidden>
+            <div class="toolbar">
+              <span class="search">🔍 Rechercher un article, un code-barres…</span>
+              <span class="chip on">Tous</span><span class="chip">Magasin</span><span class="chip">Dépôt Est</span><span class="chip">Dépôt Oran</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Code-barres</th><th>Article</th><th>Magasin</th><th>Dépôts</th><th>État</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">6130001204517</td><td>Huile de table 5 L</td><td>86</td><td>240</td><td><span class="tag ok">OK</span></td></tr>
+                  <tr><td class="mono">6130002318842</td><td>Sucre blanc 1 kg</td><td>14</td><td>0</td><td><span class="tag low">Alerte</span></td></tr>
+                  <tr><td class="mono">6130005510076</td><td>Café moulu 250 g</td><td>52</td><td>120</td><td><span class="tag ok">OK</span></td></tr>
+                  <tr><td class="mono">6130007742301</td><td>Lait en poudre 500 g</td><td>9</td><td>60</td><td><span class="tag low">Alerte</span></td></tr>
+                  <tr><td class="mono">6130009030418</td><td>Pâtes 500 g</td><td>310</td><td>900</td><td><span class="tag ok">OK</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Caisse -->
+          <div class="panel" role="tabpanel" id="panel-cash" aria-labelledby="tab-cash" hidden>
+            <div class="row2">
+              <div class="card">
+                <h4>Encaissements du mois</h4>
+                <div class="donut-row">
+                  <div class="donut" aria-hidden="true"></div>
+                  <ul class="legend">
+                    <li><i class="c1"></i>Espèces <b>62 %</b></li>
+                    <li><i class="c2"></i>Chèques <b>28 %</b></li>
+                    <li><i class="c3"></i>Virements <b>10 %</b></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="card">
+                <h4>Chèques à encaisser</h4>
+                <ul class="list">
+                  <li><span>N° 4471203 · BNA · 06/12</span><b>85 000 DA</b></li>
+                  <li><span>N° 0093318 · CPA · 10/12</span><b>42 500 DA</b></li>
+                  <li><span>N° 7710054 · BADR · 15/12</span><b>120 000 DA</b></li>
+                  <li><span>N° 2201876 · BEA · 20/12</span><b>36 800 DA</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="mock-note" data-i18n="preview.note">Illustrations : données fictives.</p>
+    </div>
+  </section>
+
+  <section class="section features" id="fonctions" aria-labelledby="featTitle">
+    <div class="wrap">
+      <h2 id="featTitle" class="section-title" data-i18n="feat.title">Tout ce qu'il faut pour vendre et gérer</h2>
+      <div class="grid">
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>
+          <h3 data-i18n="f1.t">Factures, devis et commandes</h3>
+          <p data-i18n="f1.d">Ventes, achats, retours et bons de livraison ; conversion d'une commande en facture, impression A4 ou ticket, export PDF et Excel.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5v11H3z"/><path d="M8 20v-6h8v6"/></svg>
+          <h3 data-i18n="f2.t">Stock multi-dépôts</h3>
+          <p data-i18n="f2.d">Magasin et dépôts nommés, alertes de stock, inventaire physique, codes-barres et liste d'achat périodique.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="14" width="8" height="6" rx="1"/><path d="M7 10v4h10M17 10V4"/></svg>
+          <h3 data-i18n="f3.t">Réseau local multi-postes</h3>
+          <p data-i18n="f3.d">Un serveur, plusieurs postes clients sur la même base, avec droits par utilisateur et postes autorisés.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          <h3 data-i18n="f4.t">Vendeur itinérant hors ligne</h3>
+          <p data-i18n="f4.d">Partez en tournée avec une copie locale, vendez sans connexion, puis synchronisez ventes et versements au retour.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 14h5M15 11h2"/></svg>
+          <h3 data-i18n="f5.t">Caisse, chèques et versements</h3>
+          <p data-i18n="f5.d">Suivi des paiements et soldes clients, impression des chèques et reçus de versement.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>
+          <h3 data-i18n="f6.t">Livraisons et colis</h3>
+          <p data-i18n="f6.d">Préparation des colis, indicateurs de livraison et intégration des transporteurs (Yalidine…).</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <h3 data-i18n="f7.t">Base chiffrée et sauvegardes</h3>
+          <p data-i18n="f7.d">Base de données chiffrée, sauvegarde complète et restauration, copie en ligne optionnelle.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+          <h3 data-i18n="f8.t">Notifications Telegram et assistant IA</h3>
+          <p data-i18n="f8.d">Alertes sur Telegram, recherche intelligente et import de tableurs assisté.</p>
+        </article>
+        <article class="feat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 11h5M16 15h5M16 7h5"/></svg>
+          <h3 data-i18n="f9.t">Employés et pointage</h3>
+          <p data-i18n="f9.d">Planning, import de pointeuse, confidentialité des montants et calcul de la Zakat.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section install" id="installation" aria-labelledby="instTitle">
+    <div class="wrap">
+      <h2 id="instTitle" class="section-title" data-i18n="inst.title">Installation en 3 étapes</h2>
+      <ol class="steps">
+        <li>
+          <h3 data-i18n="s1.t">Téléchargez</h3>
+          <p data-i18n="s1.d">Un seul installateur Windows 64 bits, tout compris : rien d'autre à installer.</p>
+        </li>
+        <li>
+          <h3 data-i18n="s2.t">Installez</h3>
+          <p data-i18n="s2.d">Lancez le fichier téléchargé. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</p>
+        </li>
+        <li>
+          <h3 data-i18n="s3.t">Activez</h3>
+          <p data-i18n="s3.d">Au premier démarrage, STOKY Pro envoie une demande d'activation. Vous recevez une licence d'essai de 15 ou 30 jours, puis la licence définitive.</p>
+        </li>
+      </ol>
+      <p class="integrity" id="integrity" hidden><span data-i18n="sha.label">Empreinte SHA-256 de l'installateur :</span> <code id="shaValue"></code> <button type="button" class="copy" id="copySha" data-i18n="sha.copy">Copier</button></p>
+    </div>
+  </section>
+
+  <section class="section news" id="nouveautes" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <h2 id="newsTitle" class="section-title" data-i18n="news.title">Nouveautés</h2>
+      <article class="notes" id="releaseNotes">
+        <p data-i18n="news.fallback">Les notes de chaque version sont publiées sur la page des versions.</p>
+      </article>
+      <p class="all-releases"><a href="https://github.com/zwalid2-ux/gestion-stock-releases/releases" data-i18n="news.all">Toutes les versions →</a></p>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contactTitle" hidden>
+    <div class="wrap contact-inner">
+      <h2 id="contactTitle" class="section-title" data-i18n="contact.title">Une question ? Contactez-nous</h2>
+      <div class="contact-links" id="contactLinks"></div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap">
+      <h2 data-i18n="final.title">Prêt à essayer STOKY Pro ?</h2>
+      <a class="btn btn-primary btn-lg js-download" href="https://github.com/zwalid2-ux/gestion-stock-releases/releases/latest" data-i18n="hero.download">Télécharger pour Windows</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="brand small"><img src="brand/stoky-mark.svg" width="22" height="22" alt=""> STOKY <b>Pro</b></span>
+    <span>© <span id="year">2026</span> STOKY Pro</span>
+    <a href="https://github.com/zwalid2-ux/gestion-stock-releases/releases" data-i18n="footer.releases">Versions et notes</a>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
